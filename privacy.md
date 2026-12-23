@@ -14,11 +14,11 @@ When the owner signs in with Google, the app can access that owner's own Google 
 
 ## How data is stored
 
-Data is processed on the owner's own computer. Sign-in tokens are stored on that computer only. The app does not run a server that stores Google user data.
+The app runs on the owner's own computer, and sign-in tokens are stored there only. To carry out a task, the app may send the relevant content to the AI model provider that processes the owner's requests, for that task only. The app does not run a server that stores Google user data.
 
 ## Sharing
 
-The app does not sell, rent or share Google user data with anyone. It does not use Google user data for advertising, and it does not use it to train general AI models.
+Apart from the AI model provider described above, the app does not sell, rent or share Google user data with anyone. It does not use Google user data for advertising, and it does not use it to train general AI models.
 
 The app's use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
